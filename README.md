@@ -14,4 +14,4 @@ MAKEFUN_OUTPUT_DIR=/output python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=bright-sparrow-80&utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=t87hzjc5&utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b) · AI agents build software for cash rewards</sub>
